@@ -526,8 +526,8 @@ document.querySelectorAll("[data-from]").forEach(function(e){var x=T[e.getAttrib
 document.querySelectorAll(".btn-o[href='#pricing']").forEach(function(e){e.textContent="Тарифы от "+Math.round(T.s[12]/12)+" \u20bd/мес"});}
 var p1=t>=A1&&t<B1,p2=t>=A2&&t<B2,gap=t>=B1&&t<A2,b=document.getElementById("ny-promo");if(!b||!(p1||p2||gap))return;
 if(p1||p2){document.querySelectorAll("[data-k$='12']").forEach(function(e){var k=e.getAttribute("data-k");e.innerHTML="<s style='opacity:.55;font-weight:600'>"+rub(N[k[0]][12])+"</s> "+rub(ny(N[k[0]][12]))})}
-var lead=p1?"Новогодняя цена до 24.12, 23:59 МСК":p2?"Только сегодня, до 23:59 МСК":"28 декабря — ещё один день новогодней цены";
-b.querySelector(".ny-t").textContent=lead+": год «Стандарт» — "+rub(ny(N.s[12]))+" вместо "+rub(N.s[12])+", «Плюс» — "+rub(ny(N.p[12]))+", «Семья» — "+rub(ny(N.f[12]))+". С 29 декабря цены на подписки вырастут.";
+var lead=p1?"Новогодняя цена до 24.12, 23:59 МСК":p2?"24.12 акция закончилась, 28.12 мы вернули её на один день — последний шанс в этом году. Сегодня до 23:59 МСК":"28 декабря — ещё один день новогодней цены";
+b.querySelector(".ny-t").textContent=lead+": год «Стандарт» — "+rub(ny(N.s[12]))+" вместо "+rub(N.s[12])+", «Плюс» — "+rub(ny(N.p[12]))+", «Семья» — "+rub(ny(N.f[12]))+(p2?". С 29 декабря цены выше: год «Стандарт» — "+rub(N2.s[12])+".":". С 29 декабря цены на подписки вырастут.");
 b.style.display="flex"})();</script>
 </body>
 </html>
