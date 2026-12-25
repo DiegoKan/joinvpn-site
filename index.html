@@ -296,7 +296,7 @@ footer{border-top:1px solid var(--line);padding:36px 0 calc(110px + env(safe-are
       <p class="lead">Подключение прямо в Telegram: нажмите кнопку в боте — подписка добавится в приложение. <b>3 дня бесплатно</b>, без регистрации и рекламы.</p>
       <div class="cta-row">
         <a class="btn btn-y" href="https://t.me/Joinvpnbot?start=site_main_trial" rel="noopener"><svg aria-hidden="true"><use href="#i-tg"/></svg>Попробовать бесплатно</a>
-        <a class="btn btn-o" href="#pricing">Тарифы от 124 ₽/мес</a>
+        <a class="btn btn-o" href="#pricing">Тарифы <span data-from="s">от 124 ₽</span>/мес</a>
       </div>
       <div class="micro">
         <span><svg aria-hidden="true"><use href="#i-check"/></svg>Без регистрации</span>
@@ -451,7 +451,7 @@ footer{border-top:1px solid var(--line);padding:36px 0 calc(110px + env(safe-are
         <a class="btn btn-y" href="https://t.me/Joinvpnbot?start=site_main_buy" rel="noopener"><svg aria-hidden="true"><use href="#i-tg"/></svg>Выбрать «Семья»</a>
       </article>
     </div>
-    <p class="note">Оплата и продление — в боте @Joinvpnbot. Скидка указана относительно помесячной оплаты.</p>
+    <p class="note">Оплата и продление — в боте @Joinvpnbot. Скидка указана относительно помесячной оплаты.<span id="ny-foot" hidden> Для года до 5 января: от обычной цены года.</span></p>
   </div>
 </section>
 
@@ -478,7 +478,7 @@ footer{border-top:1px solid var(--line);padding:36px 0 calc(110px + env(safe-are
     <div class="final-box">
       <img src="assets/logo.svg" alt="" width="76" height="76">
       <h2>Начните с <span class="y">3 бесплатных дней</span></h2>
-      <p>Подключение в Telegram. Понравится — выберите тариф от 124 ₽ в месяц.</p>
+      <p>Подключение в Telegram. Понравится — выберите тариф <span data-from="s">от 124 ₽</span> в месяц.</p>
       <div class="cta-row" style="justify-content:center">
         <a class="btn btn-y" href="https://t.me/Joinvpnbot?start=site_main" rel="noopener"><svg aria-hidden="true"><use href="#i-tg"/></svg>Открыть @Joinvpnbot</a>
         <a class="btn btn-o" href="https://t.me/Joinvpnbot?start=support" rel="noopener">Написать в поддержку</a>
@@ -514,20 +514,6 @@ addEventListener("scroll",function(){h.classList.toggle("scrolled",scrollY>8)},{
 if("IntersectionObserver"in window){new IntersectionObserver(function(e){heroOut=!e[0].isIntersecting&&e[0].boundingClientRect.top<0;u()}).observe(hero);
 new IntersectionObserver(function(e){finIn=e[0].isIntersecting;u()}).observe(fin)}})();
 </script>
-<script id="jv-prices">/* 17.12.2026: новогодняя акция год −30 % до 05.01 23:59 МСК и цены hike2 с 06.01 — само по дате (bot: newyear.PHASES, pricing.NEW2) */
-(function(){var N={"s": {"1": 179, "3": 459, "6": 869, "12": 1489}, "p": {"1": 209, "3": 559, "6": 1039, "12": 1719}, "f": {"1": 229, "3": 629, "6": 1149, "12": 2059}},N2={"s": {"1": 209, "3": 529, "6": 1009, "12": 1719}, "p": {"1": 249, "3": 649, "6": 1199, "12": 1979}, "f": {"1": 269, "3": 729, "6": 1329, "12": 2369}},P=30,H2=1799182800*1e3,A1=1797454800*1e3,B1=1799182800*1e3,A2=0,B2=0,t=Date.now();
-function rub(n){return String(n).replace(/\B(?=(\d{3})+(?!\d))/g," ")+" \u20bd"}
-function ny(n){return Math.floor(n*(100-P)/100)}
-var T=t>=H2?N2:N;
-if(t>=H2){document.querySelectorAll("[data-k]").forEach(function(e){var k=e.getAttribute("data-k");e.textContent=rub(T[k[0]][k.slice(1)])});
-document.querySelectorAll("[data-pm]").forEach(function(e){var k=e.getAttribute("data-pm"),m=+k.slice(1);e.textContent=Math.round(T[k[0]][m]/m)+" \u20bd / мес"});
-document.querySelectorAll("[data-sv]").forEach(function(e){var k=e.getAttribute("data-sv"),m=+k.slice(1),x=T[k[0]];e.textContent="\u2212"+Math.round((1-x[m]/(x[1]*m))*100)+"%"});
-document.querySelectorAll("[data-from]").forEach(function(e){var x=T[e.getAttribute("data-from")];e.textContent="от "+Math.round(x[12]/12)+" \u20bd"});
-document.querySelectorAll(".btn-o[href='#pricing']").forEach(function(e){e.textContent="Тарифы от "+Math.round(T.s[12]/12)+" \u20bd/мес"});}
-var p1=t>=A1&&t<B1,p2=t>=A2&&t<B2,gap=t>=B1&&t<A2,b=document.getElementById("ny-promo");if(!b||!(p1||p2||gap))return;
-if(p1||p2){document.querySelectorAll("[data-k$='12']").forEach(function(e){var k=e.getAttribute("data-k");e.innerHTML="<s style='opacity:.55;font-weight:600'>"+rub(N[k[0]][12])+"</s> "+rub(ny(N[k[0]][12]))})}
-var lead="Новогодняя акция −30 % на год до 5 января, 23:59 МСК";
-b.querySelector(".ny-t").textContent=lead+": год «Стандарт» — "+rub(ny(N.s[12]))+" вместо "+rub(N.s[12])+", «Плюс» — "+rub(ny(N.p[12]))+", «Семья» — "+rub(ny(N.f[12]))+". С 6 января цены выше: год «Стандарт» — "+rub(N2.s[12])+".";
-b.style.display="flex"})();</script>
+<script src="/assets/prices.js?v=20261225"></script>
 </body>
 </html>
