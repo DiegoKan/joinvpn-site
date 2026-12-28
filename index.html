@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>JoinVPN — один VPN на телефон, ноутбук и ТВ</title>
-<meta name="description" content="VPN для YouTube, Instagram, Discord, ChatGPT и Gemini. 3 дня бесплатно, карта не нужна. До 10 устройств в одной подписке.">
+<meta name="description" content="VPN-подписка с подключением через Telegram-бота. 3 дня бесплатно, карта не нужна. Тарифы на 3, 6 и 10 устройств.">
 <link rel="canonical" href="https://joinvpn.site/">
 <meta name="theme-color" content="#0A0A0E">
 <meta name="color-scheme" content="dark">
@@ -24,14 +24,14 @@ document.addEventListener("click",function(e){var t=e.target.closest('a[href*="t
 <meta property="og:locale" content="ru_RU">
 <meta property="og:url" content="https://joinvpn.site/">
 <meta property="og:title" content="JoinVPN — один VPN на телефон, ноутбук и ТВ">
-<meta property="og:description" content="VPN для YouTube, Instagram, Discord, ChatGPT и Gemini. 3 дня бесплатно, карта не нужна.">
+<meta property="og:description" content="VPN-подписка с подключением через Telegram-бота. 3 дня бесплатно, карта не нужна. Тарифы на 3, 6 и 10 устройств.">
 <meta property="og:image" content="https://joinvpn.site/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="JoinVPN — VPN в Telegram. 3 дня бесплатно">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="JoinVPN — один VPN на телефон, ноутбук и ТВ">
-<meta name="twitter:description" content="VPN для YouTube, Instagram, Discord, ChatGPT и Gemini. 3 дня бесплатно, карта не нужна.">
+<meta name="twitter:description" content="VPN-подписка с подключением через Telegram-бота. 3 дня бесплатно, карта не нужна. Тарифы на 3, 6 и 10 устройств.">
 <meta name="twitter:image" content="https://joinvpn.site/og.jpg">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -259,7 +259,7 @@ footer{border-top:1px solid var(--line);padding:36px 0 calc(110px + env(safe-are
 {"@type":"Question","name":"Как получить 3 дня бесплатно?","acceptedAnswer":{"@type":"Answer","text":"Откройте бота @Joinvpnbot в Telegram, нажмите «Старт» и выберите пробный период. Доступ активируется сразу, оплата для пробного периода не нужна."}},
 {"@type":"Question","name":"Сколько устройств можно подключить?","acceptedAnswer":{"@type":"Answer","text":"Пробный период — до 3 устройств, тариф «Стандарт» — до 3, «Плюс» — до 6, «Семья» — до 10."}},
 {"@type":"Question","name":"Где находятся серверы?","acceptedAnswer":{"@type":"Answer","text":"Серверы находятся в Финляндии, Швеции, Германии, Нидерландах и Польше. Локацию можно выбрать в приложении."}},
-{"@type":"Question","name":"Нужно ли указывать email, имя или телефон?","acceptedAnswer":{"@type":"Answer","text":"Нет. Всё происходит в Telegram-боте: регистрация и персональные данные не нужны."}}
+{"@type":"Question","name":"Нужно ли указывать email, имя или телефон?","acceptedAnswer":{"@type":"Answer","text":"Нет. Email и телефон не спрашиваем. Нужен только аккаунт Telegram."}}
 ]}]}
 </script>
 </head>
@@ -287,7 +287,7 @@ footer{border-top:1px solid var(--line);padding:36px 0 calc(110px + env(safe-are
 </header>
 
 <main id="main">
-<div id="ny-promo" style="display:none;margin:12px auto 0;max-width:1120px;padding:14px 18px;border:1px solid rgba(255,212,0,.55);border-radius:16px;background:rgba(255,212,0,.07);gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap"><span class="ny-t" style="font-weight:600"></span><a class="btn btn-y" href="https://t.me/Joinvpnbot?start=site_ny_buy" rel="noopener">Выбрать в боте</a></div>
+<div id="ny-promo" style="display:flex;margin:12px auto 0;max-width:1120px;padding:14px 18px;border:1px solid rgba(255,212,0,.55);border-radius:16px;background:rgba(255,212,0,.07);gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap"><span class="ny-t" style="font-weight:600">Новогодняя акция −30 % на год до 5 января, 23:59 МСК: год «Стандарт» — 1 490 ₽ вместо 2 140 ₽, «Плюс» — 2 240 ₽, «Семья» — 2 990 ₽. С 6 января цены выше: год «Стандарт» — 2 640 ₽.</span><a class="btn btn-y" href="https://t.me/Joinvpnbot?start=site_ny_buy" rel="noopener">Выбрать в боте</a></div>
 <section class="hero" id="top">
   <div class="wrap">
     <div>
@@ -379,6 +379,7 @@ footer{border-top:1px solid var(--line);padding:36px 0 calc(110px + env(safe-are
       <a class="pl" href="/instrukcii/android/"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.6 9.5 19.4 6.3a.4.4 0 0 0-.7-.4l-1.8 3.2A11 11 0 0 0 12 8c-1.8 0-3.4.4-4.9 1.1L5.3 5.9a.4.4 0 1 0-.7.4l1.8 3.2C3.3 11.2 1.3 14.3 1 18h22c-.3-3.7-2.3-6.8-5.4-8.5ZM7 15.3a1 1 0 1 1 0-2.1 1 1 0 0 1 0 2.1Zm10 0a1 1 0 1 1 0-2.1 1 1 0 0 1 0 2.1Z"/></svg>Android</a>
       <a class="pl" href="/instrukcii/windows/"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.5 10.4 4.5v7H3v-6Zm0 13 7.4 1v-7H3v6Zm8.2 1.1L21 21v-8.5h-9.8v7.1Zm0-15.2v7.1H21V3l-9.8 1.4Z"/></svg>Windows</a>
       <a class="pl" href="/instrukcii/mac/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M1.5 20h21"/></svg>macOS</a>
+      <a class="pl" href="/instrukcii/tv/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg>ТВ</a>
     </div>
     <div class="apps">
       <div class="app"><span class="ai">H</span><div><b>Happ</b><span>Приложение для подключения по подписке</span></div></div>
@@ -467,7 +468,7 @@ footer{border-top:1px solid var(--line);padding:36px 0 calc(110px + env(safe-are
       <details><summary>Как подключиться?</summary><div class="a">В боте нажмите «Подключить» — он предложит установить приложение Happ или Karing и добавит подписку в один клик. После этого остаётся включить VPN.</div></details>
       <details><summary>Сколько устройств можно подключить?</summary><div class="a">Пробный период — до 3 устройств, тариф «Стандарт» — до 3, «Плюс» — до 6, «Семья» — до 10. Подходят iOS, Android, Windows, macOS и ТВ. Пошаговые инструкции: <a href="/instrukcii/">joinvpn.site/instrukcii</a>.</div></details>
       <details><summary>Где находятся серверы?</summary><div class="a">Серверы находятся в Финляндии, Швеции, Германии, Нидерландах и Польше. Локацию можно выбрать в приложении.</div></details>
-      <details><summary>Нужно ли указывать email, имя или телефон?</summary><div class="a">Нет. Всё происходит в Telegram-боте — регистрация и персональные данные не нужны.</div></details>
+      <details><summary>Нужно ли указывать email, имя или телефон?</summary><div class="a">Нет. Email и телефон не спрашиваем. Нужен только аккаунт Telegram.</div></details>
       <details><summary>Как оплатить и продлить подписку?</summary><div class="a">Выберите тариф в боте и оплатите удобным способом из предложенных. Продлить подписку или перейти на другой тариф можно там же, в разделе профиля.</div></details>
       <details><summary>Что делать, если что-то не работает?</summary><div class="a">Напишите нам в поддержку через бота: <a href="https://t.me/Joinvpnbot?start=support" rel="noopener">t.me/Joinvpnbot?start=support</a>. Мы поможем с подключением и ответим на вопросы.</div></details>
     </div>

@@ -35,7 +35,7 @@
   });
   each("data-from", function (e, t) { e.textContent = "от " + month(t, 12); });
 
-  if (!promo) return;
+  if (!promo) { var b0 = document.getElementById("ny-promo"); if (b0) b0.style.display = "none"; return; }
   var text = "Новогодняя акция −30 % на год до 5 января, 23:59 МСК: год «Стандарт» — " + rub(price("s", 12)) + " вместо " + rub(OLD.s[12]) +
     ", «Плюс» — " + rub(price("p", 12)) + ", «Семья» — " + rub(price("f", 12)) + ". С 6 января цены выше: год «Стандарт» — " + rub(NEW.s[12]) + ".";
   var box = document.getElementById("ny-promo");
