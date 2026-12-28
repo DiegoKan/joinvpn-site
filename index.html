@@ -262,6 +262,90 @@ footer{border-top:1px solid var(--line);padding:36px 0 calc(110px + env(safe-are
 {"@type":"Question","name":"Что будет, когда 3 дня закончатся?","acceptedAnswer":{"@type":"Answer","text":"Карту для пробного периода мы не просим, поэтому автоматического списания не будет. Чтобы пользоваться дальше, выберите тариф в боте."}},{"@type":"Question","name":"Нужно ли указывать email, имя или телефон?","acceptedAnswer":{"@type":"Answer","text":"Нет. Email и телефон не спрашиваем. Нужен только аккаунт Telegram."}}
 ]}]}
 </script>
+<style id="v2">
+/* новый вид главной, 28.12.2026. Откат: убрать этот блок, вернуть копию index.html */
+section{padding:40px 0}
+.hero{padding:26px 0 24px}
+.hero::before,.hero::after,.pricing::before{display:none}
+.hero .wrap{gap:32px}
+.hero h1{margin:0 0 16px;font-size:clamp(32px,8.6vw,56px)}
+.lead{color:#c9c9d4}
+.cta-row{margin-top:22px}
+.btn-y,.mcta .btn{box-shadow:none}
+.v2-facts{margin-top:16px;font-weight:600}
+.v2-how{background:var(--card);border-radius:20px;padding:24px 22px}
+.v2-how h2{font:700 19px/1.3 var(--body);letter-spacing:0;margin-bottom:18px}
+.v2-how .steps{display:grid;grid-template-columns:1fr;gap:18px}
+.v2-how .step{display:grid;grid-template-columns:32px 1fr;gap:0 14px;padding:0;background:none;border:0;border-radius:0;overflow:visible}
+.v2-how .step::before{display:none}
+.v2-how .step .n{grid-row:1/3;width:32px;height:32px;margin:0;border-radius:50%;background:none;border:2px solid var(--y);color:var(--y);font:700 15px/1 var(--body)}
+.v2-how .step h3{font:700 17px/1.35 var(--body);letter-spacing:0;margin:0 0 2px}
+.v2-how .step p{color:#b6b6c4}
+.kicker{display:none}
+.sec-head,.sec-head.center{max-width:none;margin:0 0 20px;text-align:left}
+.sec-head h2{font-size:clamp(25px,4vw,34px)}
+.sec-head h2 .y{color:inherit}
+.sec-head p{margin-top:8px;color:#b6b6c4;font-size:16px}
+#ny-promo{flex-wrap:wrap;gap:4px 14px;align-items:baseline;margin:0 0 18px;color:var(--y2);font-size:15px;line-height:1.5}
+#ny-promo a{color:var(--y);font-weight:700;text-decoration:underline;text-underline-offset:3px;padding:8px 0}
+.v2-terms{display:none}
+.plans{gap:12px}
+.plan,.plan.hot{background:var(--card);border:0;box-shadow:none;border-radius:18px;padding:20px}
+.plan h3{font:700 19px/1.3 var(--body);letter-spacing:0}
+.plan-h{align-items:baseline}
+.plan-h>div{display:flex;flex:1;align-items:baseline;justify-content:space-between;gap:10px}
+.plan .dev{margin:0;color:#c9c9d4}
+.plan .dev svg,.plan .tag{display:none}
+.plan .btn{background:none;color:var(--ink);border:1px solid #56566a;min-height:48px;margin-top:14px}
+.plan .btn:hover{border-color:var(--y)}
+.plan .btn svg{display:none}
+.row.best{border-color:var(--line);background:rgba(255,255,255,.02)}
+.row .per small{color:#b6b6c4}
+.note{text-align:left;color:#b6b6c4}
+/* выбор срока включается скриптом; без него видны все 12 цен */
+.v2js .v2-terms{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;max-width:520px;margin:0 0 14px;padding:4px;border-radius:14px;background:var(--card)}
+.v2-terms button{min-height:46px;border:0;border-radius:11px;background:none;color:#d4d4de;font:700 15px/1 var(--body);cursor:pointer}
+.v2-terms button[aria-pressed=true]{background:var(--ink);color:var(--on-y)}
+.v2js .plan .from,.v2js .plans li{display:none}
+.v2js .plans[data-term="1"] li:nth-child(1),.v2js .plans[data-term="3"] li:nth-child(2),.v2js .plans[data-term="6"] li:nth-child(3),.v2js .plans[data-term="12"] li:nth-child(4){display:block}
+.v2js .plan .rows{margin-top:10px}
+.v2js .plan .row{padding:0;border:0;background:none;min-height:52px}
+.v2js .plan .row .pr b{font-size:25px}
+.v2js .plan .row .pr s{font:600 15px/1.3 var(--body)!important}
+.jv-fallback a{color:var(--y);text-decoration:underline;text-underline-offset:3px}
+.plat{grid-template-columns:repeat(6,1fr);gap:10px}
+.pl{grid-column:span 2;flex-direction:row;justify-content:center;min-height:52px;padding:8px;gap:8px;background:none;border-color:#3a3a47;border-radius:12px;font-size:15px}
+.pl:nth-child(n+4){grid-column:span 3}
+.pl svg{width:20px;height:20px}
+details,details[open]{background:none;border:0;border-bottom:1px solid #2a2a34;border-radius:0}
+.faq{gap:0;max-width:none}
+summary{padding:16px 0;min-height:56px}
+summary::after{background-color:transparent}
+details .a{padding:0 0 18px;color:#b6b6c4}
+.final{padding:16px 0 56px}
+.final-box{background:none;border:0;padding:8px 0}
+.final-box img{display:none}
+.final-box p{color:#b6b6c4}
+.final-box .btn-o{border:0;background:none;text-decoration:underline;text-underline-offset:3px}
+footer{color:#a0a0ae}
+@media(max-width:899px){
+  .hdr .btn{display:none}
+  .nav{display:flex;gap:18px}
+  .nav a{display:none;padding:11px 0;color:#d4d4de}
+  .nav a[href="#pricing"],.nav a[href="#faq"]{display:block}
+}
+@media(max-width:599px){.cta-row .btn{width:100%;padding:0 12px}.cta-row a.btn-y{font-size:17px;min-height:58px}}
+@media(min-width:900px){
+  section{padding:52px 0}
+  .hero{padding:52px 0}
+  .hero .wrap{grid-template-columns:1.1fr .9fr;gap:64px}
+  .plan,.plan.hot{padding:24px}
+  .ft{grid-template-columns:auto 1fr;gap:48px}
+  .ft-links{justify-content:flex-end}
+  .plat{grid-template-columns:repeat(5,1fr)}
+  .pl,.pl:nth-child(n+4){grid-column:auto}
+}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">К содержимому</a>
@@ -276,7 +360,6 @@ footer{border-top:1px solid var(--line);padding:36px 0 calc(110px + env(safe-are
   <div class="wrap">
     <a class="logo" href="#top" aria-label="JoinVPN — на главную"><img src="assets/logo.svg" alt="" width="32" height="32"><span>JOIN<span class="y">VPN</span></span></a>
     <nav class="nav" aria-label="Основная навигация">
-      <a href="#features">Возможности</a>
       <a href="/instrukcii/">Инструкции</a>
       <a href="#pricing">Тарифы</a>
       <a href="#faq">Вопросы</a>
@@ -287,83 +370,78 @@ footer{border-top:1px solid var(--line);padding:36px 0 calc(110px + env(safe-are
 </header>
 
 <main id="main">
-<div id="ny-promo" style="display:flex;margin:12px auto 0;max-width:1120px;padding:14px 18px;border:1px solid rgba(255,212,0,.55);border-radius:16px;background:rgba(255,212,0,.07);gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap"><span class="ny-t" style="font-weight:600">Новогодняя акция −30 % на год до 5 января, 23:59 МСК: год «Стандарт» — 1 042 ₽ вместо 1 489 ₽, «Плюс» — 1 203 ₽, «Семья» — 1 441 ₽. С 6 января цены выше: год «Стандарт» — 1 719 ₽.</span><a class="btn btn-y" href="https://t.me/Joinvpnbot?start=site_ny_buy" rel="noopener">Выбрать в боте</a></div>
+
 <section class="hero" id="top">
   <div class="wrap">
     <div>
-      <span class="pill"><span class="dot" aria-hidden="true"></span>3 дня бесплатно — без оплаты</span>
       <h1>Один VPN<br><span class="y">на телефон, ноутбук и ТВ</span></h1>
       <p class="lead">Подключение прямо в Telegram: нажмите кнопку в боте — подписка добавится в приложение. <b>3 дня бесплатно</b>, без регистрации и рекламы.</p>
       <div class="cta-row">
-        <a class="btn btn-y" href="https://t.me/Joinvpnbot?start=site_main_trial" rel="noopener"><svg aria-hidden="true"><use href="#i-tg"/></svg>Попробовать бесплатно</a>
+        <a class="btn btn-y" href="https://t.me/Joinvpnbot?start=site_main_trial" rel="noopener"><svg aria-hidden="true"><use href="#i-tg"/></svg>Попробовать 3 дня бесплатно</a>
       <p class="jv-fallback" style="flex-basis:100%;margin:8px 0 0;font-size:14px;line-height:1.45;max-width:100%;overflow-wrap:anywhere"><a href="tg://resolve?domain=Joinvpnbot&amp;start=site_main_trial">Не открылось? Открыть в приложении</a> <span>@Joinvpnbot</span></p>
         <a class="btn btn-o" href="#pricing">Тарифы <span data-from="s">от 124 ₽</span>/мес</a>
       </div>
-      <div class="micro">
-        <span><svg aria-hidden="true"><use href="#i-check"/></svg>Без регистрации</span>
-        <span><svg aria-hidden="true"><use href="#i-check"/></svg>Без рекламы</span>
-        <span><svg aria-hidden="true"><use href="#i-check"/></svg>До 3 устройств, в «Плюс» до 6, в «Семье» до 10</span>
-      </div>
+            <p class="v2-facts">Карта не нужна. Без регистрации и рекламы. До 3 устройств.</p>
     </div>
-    <div class="visual" aria-hidden="true">
-      <div class="phone">
-        <div class="screen">
-          <div class="screen-top"><span>JoinVPN</span><span>Telegram</span></div>
-          <div class="shield-big"><img src="assets/logo.svg" alt="" width="150" height="150"></div>
-          <div class="status"><b>Подключено</b><span><i></i>Защищённое соединение</span></div>
-          <div class="metrics">
-            <div class="metric"><small>Серверы</small><strong>FI · SE</strong></div>
-            <div class="metric"><small>Устройства</small><strong>3 / 10</strong></div>
-          </div>
-          <div class="onebtn">Подключить</div>
-        </div>
-      </div>
-      <div class="float-chip fc1"><svg><use href="#i-check"/></svg>3 дня бесплатно</div>
-      <div class="float-chip fc2"><svg><use href="#i-check"/></svg>Без рекламы</div>
-    </div>
-  </div>
-</section>
-
-<div class="stats">
-  <div class="wrap">
-    <div class="stat"><b>3 дня</b><span>бесплатный пробный</span></div>
-    <div class="stat"><b>5</b><span>стран: Финляндия, Швеция, Германия, Нидерланды, Польша</span></div>
-    <div class="stat"><b>3 / 6 / 10</b><span>устройств: «Стандарт» / «Плюс» / «Семья»</span></div>
-    <div class="stat"><b data-k="s1">179 ₽</b><span>за 1 месяц</span></div>
-  </div>
-</div>
-
-<section id="features">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="kicker">Возможности</span>
-      <h2>Всё нужное — <span class="y">уже в подписке</span></h2>
-      <p>Одна подписка на все устройства вашего тарифа.</p>
-    </div>
-    <div class="grid">
-      <article class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>Подключение в одну кнопку</h3><p>Нажмите кнопку в боте — подписка добавится в приложение. Без ручных настроек.</p></article>
-      <article class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg></div><h3>Серверы в пяти странах</h3><p>Финляндия, Швеция, Германия, Нидерланды и Польша. Выбор — в приложении.</p></article>
-      <article class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18.2 8.5c-2.9 0-4.4 2.3-6.2 3.5-1.8 1.2-3.3 3.5-6.2 3.5a3.5 3.5 0 1 1 0-7c2.9 0 4.4 2.3 6.2 3.5 1.8 1.2 3.3 3.5 6.2 3.5a3.5 3.5 0 1 0 0-7Z"/></svg></div><h3>Оплата в боте</h3><p>СБП и другие способы оплаты. Продление и смена тарифа — там же.</p></article>
-      <article class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6L12 3Z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>Без регистрации</h3><p>Всё в Telegram-боте: email, имя и телефон не нужны.</p></article>
-      <article class="card"><div class="ico"><svg viewBox="0 0 24 24"><use href="#i-dev"/></svg></div><h3>До 3, 6 и 10 устройств</h3><p>«Стандарт» — до 3 устройств, «Плюс» — до 6, «Семья» — до 10. Пробный период — до 3 устройств.</p></article>
-      <article class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m5.6 5.6 12.8 12.8"/></svg></div><h3>Без рекламы</h3><p>В подписке нет рекламы.</p></article>
-    </div>
-  </div>
-</section>
-
-<section id="how" style="padding-top:0">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="kicker">Как подключить</span>
-      <h2>Как взять VPN <span class="y">на 3 дня бесплатно</span></h2>
-      <p>Весь процесс проходит прямо в Telegram.</p>
-    </div>
+    <div class="v2-how" id="how">
+      <h2>Как взять VPN на 3 дня бесплатно</h2>
     <div class="steps">
       <div class="step"><span class="n">1</span><h3>Откройте бота</h3><p>Перейдите в <a class="inl" href="https://t.me/Joinvpnbot?start=site_main" rel="noopener">@Joinvpnbot</a> и нажмите «Старт». Регистрация не нужна.</p></div>
       <div class="step"><span class="n">2</span><h3>Возьмите 3 дня бесплатно</h3><p>Активируйте пробный период или сразу выберите тариф — оплата проходит внутри бота.</p></div>
       <div class="step"><span class="n">3</span><h3>Нажмите «Подключить»</h3><p>Бот откроет приложение Happ или Karing и добавит подписку. Остаётся включить VPN.</p></div>
     </div>
-    <div class="steps-cta" style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:24px"><a class="btn btn-y" href="https://t.me/Joinvpnbot?start=site_main_trial" rel="noopener"><svg aria-hidden="true"><use href="#i-tg"/></svg>Подключиться в Telegram</a><a class="btn btn-o" href="/instrukcii/">Инструкции по устройствам</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="pricing" class="pricing" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="kicker">Тарифы</span>
+      <h2>Тарифы <span class="y">и цены</span></h2>
+      <p>Чем дольше срок — тем выгоднее. Все возможности доступны на каждом тарифе.</p>
+    </div>
+
+    <div id="ny-promo" style="display:flex"><span class="ny-t" style="font-weight:600">Новогодняя акция −30 % на год до 5 января, 23:59 МСК: год «Стандарт» — 1 042 ₽ вместо 1 489 ₽, «Плюс» — 1 203 ₽, «Семья» — 1 441 ₽. С 6 января цены выше: год «Стандарт» — 1 719 ₽.</span><a href="https://t.me/Joinvpnbot?start=site_ny_buy" rel="noopener">Выбрать в боте</a></div>
+    <div class="v2-terms" role="group" aria-label="Срок подписки"><button type="button" data-term="1" aria-pressed="false">1 мес</button><button type="button" data-term="3" aria-pressed="false">3 мес</button><button type="button" data-term="6" aria-pressed="false">6 мес</button><button type="button" data-term="12" aria-pressed="true">Год</button></div>
+    <div class="plans" data-term="12">
+      <article class="plan">
+        <div class="plan-h"><div><h3>Стандарт</h3><span class="dev"><svg aria-hidden="true"><use href="#i-dev"/></svg>до 3 устройств</span></div></div>
+        <div class="from"><b data-from="s">от 124 ₽</b><span>/ мес</span></div>
+        <ul class="rows">
+          <li><a class="row" href="https://t.me/Joinvpnbot?start=site_main_buy" rel="noopener"><span class="per">1 месяц<small data-pm="s1">179 ₽ / мес</small></span><span class="pr"><b data-k="s1">179 ₽</b></span></a></li>
+          <li><a class="row" href="https://t.me/Joinvpnbot?start=site_main_buy" rel="noopener"><span class="per">3 месяца<small data-pm="s3">153 ₽ / мес</small></span><span class="pr"><span class="save" data-sv="s3">−15%</span><b data-k="s3">459 ₽</b></span></a></li>
+          <li><a class="row" href="https://t.me/Joinvpnbot?start=site_main_buy" rel="noopener"><span class="per">6 месяцев<small data-pm="s6">145 ₽ / мес</small></span><span class="pr"><span class="save" data-sv="s6">−19%</span><b data-k="s6">869 ₽</b></span></a></li>
+          <li><a class="row best" href="https://t.me/Joinvpnbot?start=site_main_buy" rel="noopener"><span class="per">12 месяцев<small data-pm="s12">124 ₽ / мес</small></span><span class="pr"><span class="save" data-sv="s12">−31%</span><b data-k="s12">1 489 ₽</b></span></a></li>
+        </ul>
+        <a class="btn btn-o" href="https://t.me/Joinvpnbot?start=site_main_buy" rel="noopener">Выбрать «Стандарт»</a>
+      </article>
+
+      <article class="plan">
+        <div class="plan-h"><div><h3>Плюс</h3><span class="dev"><svg aria-hidden="true"><use href="#i-dev"/></svg>до 6 устройств</span></div><span class="tag">Новый</span></div>
+        <div class="from"><b data-from="p">от 143 ₽</b><span>/ мес</span></div>
+        <ul class="rows">
+          <li><a class="row" href="https://t.me/Joinvpnbot?start=site_main_buy" rel="noopener"><span class="per">1 месяц<small data-pm="p1">209 ₽ / мес</small></span><span class="pr"><b data-k="p1">209 ₽</b></span></a></li>
+          <li><a class="row" href="https://t.me/Joinvpnbot?start=site_main_buy" rel="noopener"><span class="per">3 месяца<small data-pm="p3">186 ₽ / мес</small></span><span class="pr"><span class="save" data-sv="p3">−11%</span><b data-k="p3">559 ₽</b></span></a></li>
+          <li><a class="row" href="https://t.me/Joinvpnbot?start=site_main_buy" rel="noopener"><span class="per">6 месяцев<small data-pm="p6">173 ₽ / мес</small></span><span class="pr"><span class="save" data-sv="p6">−17%</span><b data-k="p6">1 039 ₽</b></span></a></li>
+          <li><a class="row best" href="https://t.me/Joinvpnbot?start=site_main_buy" rel="noopener"><span class="per">12 месяцев<small data-pm="p12">143 ₽ / мес</small></span><span class="pr"><span class="save" data-sv="p12">−31%</span><b data-k="p12">1 719 ₽</b></span></a></li>
+        </ul>
+        <a class="btn btn-o" href="https://t.me/Joinvpnbot?start=site_main_buy" rel="noopener">Выбрать «Плюс»</a>
+      </article>
+
+      <article class="plan hot">
+        <div class="plan-h"><div><h3>Семья</h3><span class="dev"><svg aria-hidden="true"><use href="#i-dev"/></svg>до 10 устройств</span></div><span class="tag">Выгодно</span></div>
+        <div class="from"><b data-from="f">от 172 ₽</b><span>/ мес</span></div>
+        <ul class="rows">
+          <li><a class="row" href="https://t.me/Joinvpnbot?start=site_main_buy" rel="noopener"><span class="per">1 месяц<small data-pm="f1">229 ₽ / мес</small></span><span class="pr"><b data-k="f1">229 ₽</b></span></a></li>
+          <li><a class="row" href="https://t.me/Joinvpnbot?start=site_main_buy" rel="noopener"><span class="per">3 месяца<small data-pm="f3">210 ₽ / мес</small></span><span class="pr"><span class="save" data-sv="f3">−8%</span><b data-k="f3">629 ₽</b></span></a></li>
+          <li><a class="row" href="https://t.me/Joinvpnbot?start=site_main_buy" rel="noopener"><span class="per">6 месяцев<small data-pm="f6">192 ₽ / мес</small></span><span class="pr"><span class="save" data-sv="f6">−16%</span><b data-k="f6">1 149 ₽</b></span></a></li>
+          <li><a class="row best" href="https://t.me/Joinvpnbot?start=site_main_buy" rel="noopener"><span class="per">12 месяцев<small data-pm="f12">172 ₽ / мес</small></span><span class="pr"><span class="save" data-sv="f12">−25%</span><b data-k="f12">2 059 ₽</b></span></a></li>
+        </ul>
+        <a class="btn btn-y" href="https://t.me/Joinvpnbot?start=site_main_buy" rel="noopener"><svg aria-hidden="true"><use href="#i-tg"/></svg>Выбрать «Семья»</a>
+      </article>
+    </div>
+    <p class="note">Оплата и продление — в боте @Joinvpnbot. Скидка указана относительно помесячной оплаты.<span id="ny-foot" hidden> Для года до 5 января: от обычной цены года.</span></p>
   </div>
 </section>
 
@@ -381,79 +459,6 @@ footer{border-top:1px solid var(--line);padding:36px 0 calc(110px + env(safe-are
       <a class="pl" href="/instrukcii/mac/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M1.5 20h21"/></svg>macOS</a>
       <a class="pl" href="/instrukcii/tv/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg>ТВ</a>
     </div>
-    <div class="apps">
-      <div class="app"><span class="ai">H</span><div><b>Happ</b><span>Приложение для подключения по подписке</span></div></div>
-      <div class="app"><span class="ai">K</span><div><b>Karing</b><span>Приложение для iPhone и iPad — ссылка на App Store есть в боте</span></div></div>
-    </div>
-  </div>
-</section>
-
-<section id="pricing" class="pricing" style="padding-top:0">
-  <div class="wrap">
-    <div class="sec-head center">
-      <span class="kicker">Тарифы</span>
-      <h2>Тарифы <span class="y">и цены</span></h2>
-      <p>Чем дольше срок — тем выгоднее. Все возможности доступны на каждом тарифе.</p>
-    </div>
-
-    <div class="trial">
-      <div><b>3 дня бесплатно</b><p>Без оплаты и карты, до 3 устройств. Доступ открывается сразу.</p></div>
-      <a class="btn" href="https://t.me/Joinvpnbot?start=site_main_trial" rel="noopener"><svg aria-hidden="true"><use href="#i-tg"/></svg>Получить пробный период</a>
-    </div>
-
-    <div class="plans">
-      <article class="plan">
-        <div class="plan-h"><div><h3>Стандарт</h3><span class="dev"><svg aria-hidden="true"><use href="#i-dev"/></svg>до 3 устройств</span></div></div>
-        <div class="from"><b data-from="s">от 124 ₽</b><span>/ мес</span></div>
-        <ul class="rows">
-          <li><a class="row" href="https://t.me/Joinvpnbot?start=site_main_buy" rel="noopener"><span class="per">1 месяц<small data-pm="s1">179 ₽ / мес</small></span><span class="pr"><b data-k="s1">179 ₽</b></span></a></li>
-          <li><a class="row" href="https://t.me/Joinvpnbot?start=site_main_buy" rel="noopener"><span class="per">3 месяца<small data-pm="s3">153 ₽ / мес</small></span><span class="pr"><span class="save" data-sv="s3">−15%</span><b data-k="s3">459 ₽</b></span></a></li>
-          <li><a class="row" href="https://t.me/Joinvpnbot?start=site_main_buy" rel="noopener"><span class="per">6 месяцев<small data-pm="s6">145 ₽ / мес</small></span><span class="pr"><span class="save" data-sv="s6">−19%</span><b data-k="s6">869 ₽</b></span></a></li>
-          <li><a class="row best" href="https://t.me/Joinvpnbot?start=site_main_buy" rel="noopener"><span class="per">12 месяцев<small data-pm="s12">124 ₽ / мес</small></span><span class="pr"><span class="save" data-sv="s12">−31%</span><b data-k="s12">1 489 ₽</b></span></a></li>
-        </ul>
-        <ul class="incl">
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Серверы в пяти странах: Финляндия, Швеция, Германия, Нидерланды, Польша</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Подключение в одну кнопку</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Без рекламы</li>
-        </ul>
-        <a class="btn btn-o" href="https://t.me/Joinvpnbot?start=site_main_buy" rel="noopener">Выбрать «Стандарт»</a>
-      </article>
-
-      <article class="plan">
-        <div class="plan-h"><div><h3>Плюс</h3><span class="dev"><svg aria-hidden="true"><use href="#i-dev"/></svg>до 6 устройств</span></div><span class="tag">Новый</span></div>
-        <div class="from"><b data-from="p">от 143 ₽</b><span>/ мес</span></div>
-        <ul class="rows">
-          <li><a class="row" href="https://t.me/Joinvpnbot?start=site_main_buy" rel="noopener"><span class="per">1 месяц<small data-pm="p1">209 ₽ / мес</small></span><span class="pr"><b data-k="p1">209 ₽</b></span></a></li>
-          <li><a class="row" href="https://t.me/Joinvpnbot?start=site_main_buy" rel="noopener"><span class="per">3 месяца<small data-pm="p3">186 ₽ / мес</small></span><span class="pr"><span class="save" data-sv="p3">−11%</span><b data-k="p3">559 ₽</b></span></a></li>
-          <li><a class="row" href="https://t.me/Joinvpnbot?start=site_main_buy" rel="noopener"><span class="per">6 месяцев<small data-pm="p6">173 ₽ / мес</small></span><span class="pr"><span class="save" data-sv="p6">−17%</span><b data-k="p6">1 039 ₽</b></span></a></li>
-          <li><a class="row best" href="https://t.me/Joinvpnbot?start=site_main_buy" rel="noopener"><span class="per">12 месяцев<small data-pm="p12">143 ₽ / мес</small></span><span class="pr"><span class="save" data-sv="p12">−31%</span><b data-k="p12">1 719 ₽</b></span></a></li>
-        </ul>
-        <ul class="incl">
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Всё из «Стандарта»</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>До 6 устройств одновременно</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Один ключ на все устройства тарифа</li>
-        </ul>
-        <a class="btn btn-o" href="https://t.me/Joinvpnbot?start=site_main_buy" rel="noopener">Выбрать «Плюс»</a>
-      </article>
-
-      <article class="plan hot">
-        <div class="plan-h"><div><h3>Семья</h3><span class="dev"><svg aria-hidden="true"><use href="#i-dev"/></svg>до 10 устройств</span></div><span class="tag">Выгодно</span></div>
-        <div class="from"><b data-from="f">от 172 ₽</b><span>/ мес</span></div>
-        <ul class="rows">
-          <li><a class="row" href="https://t.me/Joinvpnbot?start=site_main_buy" rel="noopener"><span class="per">1 месяц<small data-pm="f1">229 ₽ / мес</small></span><span class="pr"><b data-k="f1">229 ₽</b></span></a></li>
-          <li><a class="row" href="https://t.me/Joinvpnbot?start=site_main_buy" rel="noopener"><span class="per">3 месяца<small data-pm="f3">210 ₽ / мес</small></span><span class="pr"><span class="save" data-sv="f3">−8%</span><b data-k="f3">629 ₽</b></span></a></li>
-          <li><a class="row" href="https://t.me/Joinvpnbot?start=site_main_buy" rel="noopener"><span class="per">6 месяцев<small data-pm="f6">192 ₽ / мес</small></span><span class="pr"><span class="save" data-sv="f6">−16%</span><b data-k="f6">1 149 ₽</b></span></a></li>
-          <li><a class="row best" href="https://t.me/Joinvpnbot?start=site_main_buy" rel="noopener"><span class="per">12 месяцев<small data-pm="f12">172 ₽ / мес</small></span><span class="pr"><span class="save" data-sv="f12">−25%</span><b data-k="f12">2 059 ₽</b></span></a></li>
-        </ul>
-        <ul class="incl">
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Всё из «Стандарта»</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>До 10 устройств одновременно</li>
-          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Одна подписка на всю семью</li>
-        </ul>
-        <a class="btn btn-y" href="https://t.me/Joinvpnbot?start=site_main_buy" rel="noopener"><svg aria-hidden="true"><use href="#i-tg"/></svg>Выбрать «Семья»</a>
-      </article>
-    </div>
-    <p class="note">Оплата и продление — в боте @Joinvpnbot. Скидка указана относительно помесячной оплаты.<span id="ny-foot" hidden> Для года до 5 января: от обычной цены года.</span></p>
   </div>
 </section>
 
@@ -482,7 +487,7 @@ footer{border-top:1px solid var(--line);padding:36px 0 calc(110px + env(safe-are
       <h2>Начните с <span class="y">3 бесплатных дней</span></h2>
       <p>Подключение в Telegram. Понравится — выберите тариф <span data-from="s">от 124 ₽</span> в месяц.</p>
       <div class="cta-row" style="justify-content:center">
-        <a class="btn btn-y" href="https://t.me/Joinvpnbot?start=site_main" rel="noopener"><svg aria-hidden="true"><use href="#i-tg"/></svg>Открыть @Joinvpnbot</a>
+        <a class="btn btn-y" href="https://t.me/Joinvpnbot?start=site_main_trial" rel="noopener"><svg aria-hidden="true"><use href="#i-tg"/></svg>Попробовать 3 дня бесплатно</a>
         <a class="btn btn-o" href="https://t.me/Joinvpnbot?start=support" rel="noopener">Написать в поддержку</a>
       </div>
     </div>
@@ -517,5 +522,11 @@ if("IntersectionObserver"in window){new IntersectionObserver(function(e){heroOut
 new IntersectionObserver(function(e){finIn=e[0].isIntersecting;u()}).observe(fin)}})();
 </script>
 <script src="/assets/prices.js?v=20261225"></script>
+<script>
+(function(){var p=document.querySelector(".plans[data-term]"),b=document.querySelectorAll(".v2-terms button");
+if(!p||!b.length)return;document.documentElement.classList.add("v2js");
+b.forEach(function(x){x.addEventListener("click",function(){p.setAttribute("data-term",x.getAttribute("data-term"));
+b.forEach(function(y){y.setAttribute("aria-pressed",y===x?"true":"false")})})})})();
+</script>
 </body>
 </html>
